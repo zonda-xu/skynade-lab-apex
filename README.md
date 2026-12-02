@@ -4,6 +4,8 @@
 
 ## 运行本版
 
+**[在线打开手柄训练版](https://zonda-xu.github.io/skynade-lab-apex/)**
+
 - 在 [Actions 构建记录](https://github.com/zonda-xu/skynade-lab-apex/actions/workflows/static.yml) 选择成功的构建，下载 **SkyNade-Lab-offline**，解压后用桌面 Chrome 或 Edge 打开 `index.html`。
 - 从 **Code → Download ZIP** 下载源码也可离线构建。在解压后的仓库根目录运行 `python tools/build.py`（macOS/Linux 可用 `python3`），打开生成的 `dist/index.html`。构建只用 Python 3 标准库。地图和素材已随仓库提供。
 
